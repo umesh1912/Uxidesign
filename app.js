@@ -3,6 +3,8 @@
 (() => {
   // Testimonials and Writing hold placeholder copy; switch on once real content is in data.js.
   const SHOW_PLACEHOLDERS = false;
+  // Vibe coding section on the home page; hidden for now, switch on to show it again.
+  const SHOW_VIBE = false;
   const STORE_KEY = 'ua-portfolio-v4';
   const PAGE_SIZE = 12;
   const VIBE_SIZE = 8;
@@ -188,16 +190,18 @@
       </div>
     </section>
 
+    ${SHOW_VIBE ? `
     <section id="vibe" class="section">
-      ${sectionHead('01 · Vibe coding', 'Ideas I\'ve built into working apps with Claude',
+      ${sectionHead('Vibe coding', 'Ideas I\'ve built into working apps with Claude',
         '<div class="filters" id="vibe-filters"></div>', 'section-head--split section-head--tight')}
       <p class="vibe-intro">Fintech and risk platforms, mobile apps, a healthcare platform and a game, taken from a prompt to a clickable prototype with Claude. Each one is a real, working interface, not a static mockup.</p>
       <div class="cells vibes" id="vibe-slot"></div>
       <div class="more-wrap more-wrap--top" id="vibe-more"></div>
     </section>
+    ` : ''}
 
     <section id="process" class="section">
-      ${sectionHead('02 · Process', 'Five steps, with AI speeding up the slow parts')}
+      ${sectionHead('01 · Process', 'Five steps, with AI speeding up the slow parts')}
       <div class="cells steps">${map(PROCESS, s => `
         <div class="step">
           <span class="step-num">${s.n}</span>
@@ -209,7 +213,7 @@
     </section>
 
     <section id="services" class="section">
-      ${sectionHead('03 · What I bring', 'Skills I bring to a product team')}
+      ${sectionHead('02 · What I bring', 'Skills I bring to a product team')}
       <div class="cells services">${map(SERVICES, s => `
         <div class="service">
           <span class="service-num">${s.n}</span>
@@ -222,7 +226,7 @@
 
     ${SHOW_PLACEHOLDERS ? `
     <section id="testimonials" class="section">
-      ${sectionHead('04 · Kind words', 'What collaborators say')}
+      ${sectionHead('03 · Kind words', 'What collaborators say')}
       <div class="cells quotes">${map(TESTIMONIALS, t => `
         <figure class="quote">
           <span class="quote-mark">“</span>
@@ -232,7 +236,7 @@
       </div>
     </section>
     <section id="writing" class="section">
-      ${sectionHead('05 · Writing &amp; talks', 'Notes on AI-augmented design',
+      ${sectionHead('04 · Writing &amp; talks', 'Notes on AI-augmented design',
         '<a href="https://medium.com/@anghanumeshd8" target="_blank" rel="noopener" style="font:700 14px var(--sans)">All articles on Medium ↗</a>', 'section-head--split section-head--tight')}
       ${map(WRITING, w => `
         <a class="writing-row" href="https://medium.com/@anghanumeshd8" target="_blank" rel="noopener">
@@ -403,7 +407,7 @@
       document.title = 'About · Umesh Anghan';
     } else {
       app.innerHTML = homePage();
-      refreshVibe();
+      if (SHOW_VIBE) refreshVibe();
       document.title = 'Umesh Anghan · Senior Product Designer';
     }
 
