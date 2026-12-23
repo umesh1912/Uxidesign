@@ -389,8 +389,6 @@ h1 em, h2 em { color: var(--accent); font-style: italic; font-weight: 600; }
 .edu-school { font-size: 13px; color: var(--muted); margin-top: 4px; }
 .edu-meta { text-align: right; font-size: 13px; color: var(--subtle); }
 .edu-meta b { display: block; margin-top: 4px; color: var(--fg); font-weight: 600; }
-.cv-wrap { padding: 28px var(--gutter); }
-.cv-wrap .pill-btn--outline { padding: 14px 24px; }
 
 /* ---------- Contact & footer (full width bands) ---------- */
 .contact { background: var(--invert-bg); color: var(--invert-fg); border-bottom: 1px solid var(--line); }

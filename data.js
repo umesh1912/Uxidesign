@@ -119,7 +119,7 @@ const WRITING = [
   {type:'Talk / workshop',title:'Talk or training session title — add link'}
 ];
 
-// Roles and responsibilities follow the CV (Umesh-Anghan-CV.pdf). `domain` drives the logo and the website link.
+// Roles and responsibilities follow the CV. `domain` drives the logo and the website link.
 const EXPERIENCE = [
   {dates:'Aug 2019 – Nov 2026',company:'Cayzen Technologies',domain:'cayzen.com',role:'Senior AI-Driven Product Designer · Scrum Master',
    points:['Lead product discovery, stakeholder workshops and UX strategy, turning business goals and research insights into clear design requirements.',

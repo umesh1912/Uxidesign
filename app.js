@@ -158,7 +158,6 @@
           </div>
           <div class="hero-actions">
             <button class="pill-btn" data-go="work">See my work</button>
-            <a class="pill-btn pill-btn--outline" href="Umesh-Anghan-CV.pdf" download="Umesh-Anghan-CV.pdf">Download CV</a>
           </div>
         </div>
         <div class="portrait">
@@ -382,7 +381,6 @@
           <div><div class="edu-degree">${esc(ed.degree)}</div><div class="edu-school">${esc(ed.school)}</div></div>
           <div class="edu-meta"><div>${esc(ed.years)}</div><b>${esc(ed.score)}</b></div>
         </div>`)}
-        <div class="cv-wrap"><a class="pill-btn pill-btn--outline" href="Umesh-Anghan-CV.pdf" download="Umesh-Anghan-CV.pdf">Download CV</a></div>
       </div>
     </section>`;
   }
