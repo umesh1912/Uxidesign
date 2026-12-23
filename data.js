@@ -121,7 +121,7 @@ const WRITING = [
 
 // Roles and responsibilities follow the CV (Umesh-Anghan-CV.pdf). `domain` drives the logo and the website link.
 const EXPERIENCE = [
-  {dates:'Aug 2019 – Present',current:true,company:'Cayzen Technologies',domain:'cayzen.com',role:'Senior AI-Driven Product Designer · Scrum Master',
+  {dates:'Aug 2019 – Nov 2026',company:'Cayzen Technologies',domain:'cayzen.com',role:'Senior AI-Driven Product Designer · Scrum Master',
    points:['Lead product discovery, stakeholder workshops and UX strategy, turning business goals and research insights into clear design requirements.',
      'Design end-to-end user flows, wireframes and high-fidelity UI by hand in Figma for web and mobile products, from first sketch to final pixel.',
      'Built the design system from the ground up: colour, typography and spacing tokens, components with variants, and usage guidelines, mirrored in Storybook with engineering.',
